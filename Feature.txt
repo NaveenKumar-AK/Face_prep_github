@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hey hi hello nanbargaleyy
+=======
+hey hello broskies 
+>>>>>>> main-feature1
